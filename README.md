@@ -29,3 +29,4 @@ Bu geliştirme ve test sürecinde **Precision, Recall, mAP50 ve mAP50-95** gibi 
 ![Tespit Örneği 1](assets/tespit_ornek_1.jpg)
 
 ![Tespit Örneği 2](assets/tespit_ornek_2.jpg)
+NOT:Google Gemini Pro AI modelinden yardım alınarak yapılmıştır.
