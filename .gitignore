@@ -1,0 +1,9 @@
+*.pt
+*.mp4
+*.avi
+*.mov
+*.zip
+*.rar
+dataset/
+runs/
+__pycache__/
